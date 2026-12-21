@@ -16,4 +16,4 @@ jobs:
           script: |
             cd /opt/restaurant/staging
             git pull origin develop
-            docker compose -f infra/docker/docker-compose.yml up -d --remove-orphans
+            docker compose -f infra/docker/docker-compose.yml up -d --build
