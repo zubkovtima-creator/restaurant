@@ -48,3 +48,4 @@ Backend должен отдавать `GET /health` → HTTP 200. DevOps нас�
 - CI/CD: `.github/workflows/ci.yml`, `.github/workflows/deploy-staging.yml`
 - Доступ к серверу: только у DevOps и тимлида
 - Секреты: GitHub Secrets (`VPS_HOST`, `VPS_USER`, `VPS_SSH_KEY`), `.env` на сервере
+# test backend role
